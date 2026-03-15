@@ -1,0 +1,27 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.DS_Store
+__pycache__/
+venv/
+venv/bin/
+venv/lib/
+venv/etc/
+venv/include/
+venv/pyvenv.cfg
+venv/share
+__pycache__/
+*.pyc
+.env
+data/raw/*
+data/processed/*
+.airflow/
+logs/
+.DS_Store
+venv/lib/python*/site-packages/
+venv/lib/python*/dist-packages/
+venv/lib/python*/site-packages/*
+venv/lib/python*/dist-packages/*
+venv/lib/python*/site-packages/airflow/
+venv/lib/python*/dist-packages/airflow/
+venv/lib/python*/site-packages/airflow/providers/
+venv/lib/python*/dist-packages/airflow/providers/
+venv/lib/python*/site-packages/airflow/providers/
